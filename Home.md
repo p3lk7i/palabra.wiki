@@ -1,7 +1,7 @@
 # Palabra (PLB) DDL Language Specification
 
 **Author:** [Pablo427](https://github.com/palabra)  
-**License:** [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/)  
+**License:** Apache Version 2.0
 
 ---
 
@@ -68,8 +68,6 @@ Each line has the format: [level:key]value
 [3:position]Site Worker
 [3:experience]12 years
 [3:skills]Masonry,Carpentry,Operating Heavy Machinery
-[3:skills]
-[3:skills]
 [3:certifications]OSHA Safety Training
 [2:contact]Phone
 [3:number]+1-555-123-4567
@@ -116,5 +114,6 @@ Each line has the format: [level:key]value
 - With proper code blocks and indentation, your examples render beautifully on GitHub.  
 - Makes it perfect for specifications, demos, or structured examples.
 
-EOF
+and because simplicitas praevalet ...
 
+EOF
