@@ -1,4 +1,4 @@
-# Palabra (PLB) DDL Language Specification
+# Palabra427 (PLB427) DDL Language Specification
 
 **Author:** [Pablo427](https://github.com/palabra)  
 **License:** Apache Version 2.0
@@ -56,6 +56,13 @@ Each line has the format: [level:key]value
             [4:Battery]1.3 kWh
             [4:Features]Eco Mode
 ```
+## Ready-to-use parsers (zero dependencies)
+
+- Python → 47 lines → `palabra/py/parse.py`
+- JavaScript → 39 lines → `palabra/js/parse.js`
+
+Just copy the file and `parse_plb(your_text)` → proper tree.
+
 ### 3.3 Describe person 
 ```
 [1:class]Person
@@ -93,6 +100,15 @@ Each line has the format: [level:key]value
     [2:Style]Zero comments except section headers, must work copy-paste
     [2:Bonus]Include a one-liner to test the whole config with nginx -t
 ```
+# Palabra search
+
+[4:^ab.*ex$]^[0-9]+$ // search for keys and values on level 4 in my doc etc.
+
+[Brand]Toyota[4:Battery].*]" // find Brand=Toyota and search on level 4 for Battery.
+
+This way we can nest queries and combine them with reg-ex. So palabra let to describe 
+the data and describe the search.
+
 # Why Palabra (PLB) DDL is for you ?
 
 ## 1. Human-Readable
